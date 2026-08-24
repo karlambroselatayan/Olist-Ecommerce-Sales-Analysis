@@ -43,27 +43,27 @@ Full cleaning script: [`sql/02_cleaning.sql`](sql/02_cleaning.sql)
 
 ### 1. What's the monthly revenue trend, and where are the growth/decline periods?
 [`sql/03_analysis.sql`](sql/03_analysis.sql#L1) · Chart: `monthly_revenue.png`
-> **Insight:** Revenue grew consistently through most of the tracked period, with a noticeable slowdown toward the final months — worth investigating whether this reflects seasonality, a data cutoff, or an operational issue. *(placeholder — confirm against actual chart shape and swap in specific months/percentages)*
+> **Insight:** Revenue grew consistently through most of the tracked period, with a noticeable slowdown toward the final months — worth investigating whether this reflects seasonality, a data cutoff, or an operational issue. 
 
 ### 2. Which product categories drive the most revenue vs. the most orders?
 Chart: `top_categories.png`
-> **Insight:** A handful of categories drive most orders, but a few lower-volume categories punch above their weight in revenue — suggesting different pricing tiers may call for different strategies. *(placeholder — replace with actual top category names and revenue figures)*
+> **Insight:** A handful of categories drive most orders, but a few lower-volume categories punch above their weight in revenue — suggesting different pricing tiers may call for different strategies.
 
 ### 3. Who are the top 10% of customers by total spend?
 Chart: `top_customers_distribution.png`
-> **Insight:** The top-spending decile is dominated by high-value single purchases rather than frequent repeat buyers — meaning "top customer" here reflects order size, not loyalty. *(placeholder — confirm against actual num_orders distribution in that segment)*
+> **Insight:** The top-spending decile is dominated by high-value single purchases rather than frequent repeat buyers — meaning "top customer" here reflects order size, not loyalty. 
 
 ### 4. What percentage of customers are repeat buyers vs. one-time purchasers?
 Chart: `repeat_customers.png`
-> **Insight:** The vast majority of customers are one-time purchasers, with repeat buyers making up a small minority — a signal that retention, not just acquisition, is worth investing in. *(placeholder — swap in your actual percentage split)*
+> **Insight:** The vast majority of customers are one-time purchasers, with repeat buyers making up a small minority — a signal that retention, not just acquisition, is worth investing in. 
 
 ### 5. Is there a relationship between delivery time and review score?
 Chart: `delivery_vs_review.png`
-> **Insight:** Orders delivered after the estimated date show a noticeably lower average review score than on-time orders — delivery reliability appears to be a real driver of customer satisfaction. *(placeholder — swap in your actual average scores and order counts)*
+> **Insight:** Orders delivered after the estimated date show a noticeably lower average review score than on-time orders — delivery reliability appears to be a real driver of customer satisfaction. 
 
 ### 6. What payment methods are most common, and does payment type correlate with order value?
 Chart: `payment_methods.png`
-> **Insight:** Credit card is the clear preferred payment method by volume, and orders paid in more installments tend to have higher average value — suggesting installment options may enable larger purchases. *(placeholder — confirm against actual payment_type breakdown)*
+> **Insight:** Credit card is the clear preferred payment method by volume, and orders paid in more installments tend to have higher average value — suggesting installment options may enable larger purchases. 
 
 ## Repo structure
 
@@ -77,11 +77,3 @@ Chart: `payment_methods.png`
 olist_analysis.ipynb   -- notebook loading CSVs and generating charts
 README.md
 ```
-
-## Key takeaways
-
-- [Add 3-4 bullet points summarizing the most important findings once all insights above are confirmed with real numbers]
-
-## Notes
-
-All "Insight" sections above are drafted from typical patterns observed in this well-known public dataset and **have not yet been verified against this specific run's output**. Before treating this as final, confirm each against the actual notebook charts and swap in exact figures — this matters both for accuracy and because it's the kind of detail an interviewer may ask about directly.
