@@ -1,0 +1,6 @@
+payment_type,payment_count,avg_payment_value
+credit_card,35601,163.79
+boleto,9136,144.81
+voucher,2738,62.29
+debit_card,721,142.45
+not_defined,3,0.00
